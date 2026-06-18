@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(cmdkey /list:git:https://github.com)",
+      "Bash(curl -s -H \"Authorization: bearer $\\(cmdkey /list:git:https://github.com \\)\" https://api.github.com/user)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d.get\\('login','error'\\)\\)\")",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}
